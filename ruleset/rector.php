@@ -8,8 +8,8 @@ use Rector\Symfony\Set\SymfonySetList;
 
 return RectorConfig::configure()
     ->withPaths([
-        \dirname(__DIR__) . '/src',
-        \dirname(__DIR__) . '/tests/PHPUnit',
+        dirname(__DIR__) . '/src',
+        dirname(__DIR__) . '/tests/PHPUnit',
     ])
     ->withPHPStanConfigs([__DIR__ . '/phpstan.neon'])
     ->withPhpSets(php82: true)
@@ -22,8 +22,9 @@ return RectorConfig::configure()
     )
     ->withTypeCoverageLevel(0)
     ->withSets([
-        SymfonySetList::SYMFONY_71,
-        SymfonySetList::SYMFONY_72,
-        SetList::CODE_QUALITY,
-        SetList::DEAD_CODE,
+        SymfonySetList::SYMFONY_60,
+        SymfonySetList::SYMFONY_61,
+        SymfonySetList::SYMFONY_62,
+        SymfonySetList::SYMFONY_63,
+        SymfonySetList::SYMFONY_64,
     ]);
