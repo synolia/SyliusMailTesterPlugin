@@ -18,7 +18,6 @@ final class ResolvableFormTypeResolverCompilerPassTest extends KernelTestCase
         self::assertNotNull($formTypeResolver);
         $reflectionProvider = new \ReflectionClass($formTypeResolver);
         $formTypesProperty = $reflectionProvider->getProperty('formTypes');
-        $formTypesProperty->setAccessible(true);
         /** @var array $formTypes */
         $formTypes = $formTypesProperty->getValue($formTypeResolver);
 

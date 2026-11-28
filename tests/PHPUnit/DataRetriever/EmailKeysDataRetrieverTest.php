@@ -4,14 +4,13 @@ declare(strict_types=1);
 
 namespace Tests\Synolia\SyliusMailTesterPlugin\PHPUnit\DataRetriever;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Synolia\SyliusMailTesterPlugin\DataRetriever\EmailKeysDataRetriever;
 
 final class EmailKeysDataRetrieverTest extends TestCase
 {
-    /**
-     * @dataProvider configurationDataProvider
-     */
+    #[DataProvider('configurationDataProvider')]
     public function testCreateInstance(array $configuration, array $expectedResult): void
     {
         self::assertSame(
@@ -20,7 +19,7 @@ final class EmailKeysDataRetrieverTest extends TestCase
         );
     }
 
-    public function configurationDataProvider(): \Generator
+    public static function configurationDataProvider(): \Generator
     {
         yield 'Empty array' => [[], []];
         yield 'Simple array key/value' => [
