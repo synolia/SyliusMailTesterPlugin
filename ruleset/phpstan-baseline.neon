@@ -1,0 +1,211 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''channel'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''couponCode'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 2
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''form_subject'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''localeCode'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''promotionCoupon'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''recipient'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 3
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''resetUrl'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset ''subjects'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot access offset string on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot call method add\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Cannot call method getCode\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Method Synolia\\SyliusMailTesterPlugin\\Controller\\MailTesterController\:\:getMailData\(\) should return array but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#1 \$code of method Sylius\\Component\\Mailer\\Sender\\SenderInterface\:\:send\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#1 \$emailKey of method Synolia\\SyliusMailTesterPlugin\\Resolver\\FormTypeResolver\:\:getFormType\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#1 \$key of function array_key_exists expects int\|string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#1 \$recipient of method Synolia\\SyliusMailTesterPlugin\\Controller\\MailTesterController\:\:getEveryForms\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#2 \$recipients of method Sylius\\Component\\Mailer\\Sender\\SenderInterface\:\:send\(\) expects array\<string\|null\>, array\<int, mixed\> given\.$#'
+			identifier: argument.type
+			count: 3
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Parameter \#4 \$attachments of method Sylius\\Component\\Mailer\\Sender\\SenderInterface\:\:send\(\) expects array\<string\>, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/MailTesterController.php
+
+		-
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: ../src/Form/Type/ChoiceSubjectsType.php
+
+		-
+			message: '#^Cannot call method getRepository\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: ../src/Form/Type/LimitedEntityType.php
+
+		-
+			message: '#^Parameter \#1 \$maxResults of method Doctrine\\ORM\\QueryBuilder\:\:setMaxResults\(\) expects int\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/LimitedEntityType.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: ../src/Form/Type/MailTesterType.php
+
+		-
+			message: '#^Cannot access offset ''form_every_subjects'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Form/Type/MailTesterType.php
+
+		-
+			message: '#^Cannot access offset ''form_subject'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Form/Type/MailTesterType.php
+
+		-
+			message: '#^Cannot access offset ''subject'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Form/Type/MailTesterType.php
+
+		-
+			message: '#^Parameter \#1 \$child of method Symfony\\Component\\Form\\FormBuilderInterface\:\:add\(\) expects string\|Symfony\\Component\\Form\\FormBuilderInterface, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/MailTesterType.php
+
+		-
+			message: '#^Cannot call method fullPath\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Form/Type/Plugin/InvoicingPlugin/InvoiceType.php
+
+		-
+			message: '#^Method Synolia\\SyliusMailTesterPlugin\\Form\\Type\\Plugin\\InvoicingPlugin\\InvoiceType\:\:__construct\(\) has parameter \$hasEnabledPdfFileGenerator with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: ../src/Form/Type/Plugin/InvoicingPlugin/InvoiceType.php
+
+		-
+			message: '#^Only booleans are allowed in a negated boolean, mixed given\.$#'
+			identifier: booleanNot.exprNotBoolean
+			count: 1
+			path: ../src/Form/Type/Plugin/InvoicingPlugin/InvoiceType.php
+
+		-
+			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/ShipmentConfirmation.php
+
+		-
+			message: '#^Cannot call method getNumber\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Form/Type/SyliusPlusReturnRequestType.php
+
+		-
+			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/SyliusPlusReturnRequestType.php
+
+		-
+			message: '#^Parameter \#3 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/SyliusPlusReturnRequestType.php
+
+		-
+			message: '#^Parameter \#4 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Form/Type/SyliusPlusReturnRequestType.php
