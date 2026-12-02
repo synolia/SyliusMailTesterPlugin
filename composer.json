@@ -10,7 +10,7 @@
     "description": "Mail Tester Plugin.",
     "license": "MIT",
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "fakerphp/faker": "^1.10",
         "sylius/sylius": "^2.2",
         "symfony/service-contracts": "^3.5",
