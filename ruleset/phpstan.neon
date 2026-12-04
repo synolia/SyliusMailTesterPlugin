@@ -1,18 +1,21 @@
+includes:
+    - phpstan-baseline.neon
+
 parameters:
-    level: 8
+    level: max
     reportUnmatchedIgnoredErrors: false
+    treatPhpDocTypesAsCertain: false
     paths:
         - ../src
+    bootstrapFiles:
+        - ../vendor/autoload.php
     excludePaths:
-        # Makes PHPStan crash
-        - ../src/Form/Type/Plugin/InvoicingPlugin/InvoiceType.php
-
+        - ../tests
     ignoreErrors:
         - identifier: missingType.iterableValue
         - identifier: missingType.generics
-        - '#^Method [\w\\]+Type::render\(\) has parameter \$[\w]+ with no typehint specified.$#'
-        - '#Cannot call method [a-zA-Z0-9]+\(\) on Symfony\\Component\\Config\\Definition\\Builder\\NodeParentInterface\|null.#'
-        - '#Call to method [a-zA-Z0-9]+\(\) on an unknown class Sylius\\Plus#'
-        - '#Parameter \$[a-zA-Z0-9]+ of anonymous function has invalid typehint type Sylius\\Plus#'
-        - "#^Parameter \\$returnRequestInterface of anonymous function has invalid type Sylius\\\\Plus\\\\Returns\\\\Domain\\\\Model\\\\ReturnRequestInterface\\.$#"
-        - "#^Call to an undefined method Symfony\\\\Component\\\\HttpFoundation\\\\Session\\\\SessionInterface\\:\\:getFlashBag\\(\\)\\.$#"
+        # Plugin-specific ignores (with a comment explaining why) go below this line
+        # Sylius Plus and sylius/invoicing-plugin are optional integrations, not installed in the dev dependencies
+        -
+            message: '#Sylius\\(Plus|InvoicingPlugin)\\#'
+            identifier: class.notFound

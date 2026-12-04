@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Synolia\SyliusMailTesterPlugin\PHPUnit\Resolver;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use Sylius\Bundle\CoreBundle\Mailer\Emails;
 use Sylius\Bundle\UserBundle\Mailer\Emails as UserBundleEmails;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase;
@@ -41,17 +42,14 @@ final class FormTypeResolverTest extends KernelTestCase
         $this->formTypeResolver->getFormType('my-dummy-not-existing-form-type');
     }
 
-    /**
-     * @dataProvider provideEmailKeyAndExpectedForm
-     *
-     * @param class-string<object> $className
-     */
+    /** @param class-string<object> $className */
+    #[DataProvider('provideEmailKeyAndExpectedForm')]
     public function testItRetrieveCorrectFormForEmailKey(string $emailKey, string $className): void
     {
         self::assertInstanceOf($className, $this->formTypeResolver->getFormType($emailKey));
     }
 
-    public function provideEmailKeyAndExpectedForm(): \Generator
+    public static function provideEmailKeyAndExpectedForm(): \Generator
     {
         yield 'Refund plugin' => ['units_refunded', \Synolia\SyliusMailTesterPlugin\Form\Type\Plugin\RefundPlugin\UnitsRefundedType::class];
         yield 'Contact request' => [Emails::CONTACT_REQUEST, \Synolia\SyliusMailTesterPlugin\Form\Type\ContactRequestType::class];
